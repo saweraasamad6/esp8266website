@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESP8266 Sensor Dashboard</title>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f6f9;
+    }
+
+    /* Navbar */
+    .navbar {
+        background: #1e293b;
+        color: white;
+        padding: 15px 20px;
+        font-size: 20px;
+    }
+
+    /* Layout */
+    .container {
+        display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+        width: 220px;
+        background: #0f172a;
+        min-height: 100vh;
+        color: white;
+        padding-top: 20px;
+    }
+
+    .sidebar a {
+        display: block;
+        color: #cbd5f5;
+        padding: 12px 20px;
+        text-decoration: none;
+    }
+
+    .sidebar a:hover {
+        background: #1e293b;
+        color: white;
+    }
+
+    /* Main Content */
+    .main {
+        flex: 1;
+        padding: 20px;
+    }
+
+    /* Cards */
+    .cards {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    .card h2 {
+        margin: 0;
+        font-size: 18px;
+        color: #334155;
+    }
+
+    .value {
+        font-size: 32px;
+        margin-top: 10px;
+        color: #0f172a;
+    }
+
+    /* Chart Placeholder */
+    .chart {
+        margin-top: 30px;
+        background: white;
+        height: 250px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #64748b;
+        font-size: 18px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Status */
+    .status {
+        color: #22c55e;
+        font-size: 14px;
+    }
+</style>
+</head>
+<body>
+
+<div class="navbar">
+    ESP8266 Sensor Dashboard
+    <span class="status"> ● Online</span>
+</div>
+
+<div class="container">
+    <div class="sidebar">
+        <a href="#">Dashboard</a>
+        <a href="#">Sensors</a>
+        <a href="#">Graphs</a>
+        <a href="#">Settings</a>
+    </div>
+
+    <div class="main">
+        <div class="cards">
+            <div class="card">
+                <h2>Temperature</h2>
+                <div class="value">26 °C</div>
+            </div>
+
+            <div class="card">
+                <h2>Humidity</h2>
+                <div class="value">60 %</div>
+            </div>
+
+            <div class="card">
+                <h2>Gas Level</h2>
+                <div class="value">Normal</div>
+            </div>
+
+            <div class="card">
+                <h2>Light</h2>
+                <div class="value">Bright</div>
+            </div>
+        </div>
+
+        <div class="chart">
+            Sensor Graph Area (Chart.js later)
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
